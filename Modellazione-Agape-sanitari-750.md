@@ -3,30 +3,40 @@ Modellazione del WC Agape 750
 Misure: cm 35,5 x 57,5p x 40h
 
 * creo un box delle dimensioni indicate e con 6 segmenti per lato
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(1).png)
 
-*seleziono i polygon superiori e li estrudo in negativo
+* seleziono i 16 polygon superiori centrali e li estrudo in negativo
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(2).png)
 
-*lavorando sui vertici, li sposto in modo da rendere il bordo del giusto spessore, poi creo una sporgenza più o meno fluida
+* lavorando sui vertici della parte frontale del WC, li sposto in modo da creare una sporgenza più o meno fluida, poi inserisco 3 loop
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(3).png)
 
-* edit poly-> edges e inserisco 3 loop (come in figura)
+* muovo i vertici della tazza in modo da inclinarla nella parte anteriore
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(4).png)
 
-*muovo i vertici della vasca interna in modo da renderla curva nella parte anteriore
+* nella parte inferiore creo una conca e da essa faccio partire il tubo di scarico
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(5).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(6).png)
 
+* creo il pezzo di collegamento tra il tubo e il wc
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(7).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(8).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(9).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(10).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(11).png)
 
+* faccio combaciare i vertici ed eventualmente li unisco con **Collapse**
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(12).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(13).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(14).png)
 
+* creo l'ultimo tubo nella parte superiore
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(15).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(16).png)
 
+* do spessore ai vari tubi estrudendo le facce
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(17).png)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(18).png)
 
-
-
-
-* edit ploty -> polygon e seleziono la parte superiore del box, poi la copio (clone as object)
-![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/6%20seleziono%20polygons.png)
-![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/6.1%20copio%20polygons%20(object).png)
-
-* clono l'oggetto
-![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/9%20copio%20elemento.png)
-* assemblo il tutto scalando leggermente le due tavolette in modo da creare un minimo di differenza
-![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/10%20assemblo%20creando%20scaletta.png)
-* applico il turbosmooth solo al box di base
-![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/11%20turbo%20alla%20base.png)
-* infine unisco i componenti con attach
+* aggiungo dei loop (come in figura)
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(21).png)
