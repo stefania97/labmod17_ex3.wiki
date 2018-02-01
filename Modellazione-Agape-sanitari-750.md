@@ -40,3 +40,6 @@ Misure: cm 35,5 x 57,5p x 40h
 
 * aggiungo dei loop (come in figura)
 ![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(21).png)
+
+*attivo il turbosmooth
+![](https://github.com/stefania97/labmod17_ex3/blob/master/img/tutorial/WC_tutorial%20(22).png)
